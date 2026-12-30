@@ -14,5 +14,5 @@ Reference-video analysis and a Remotion production of a Nepali explainer (Claude
 ```bash
 cd video && npm ci
 npx remotion render Main out/render_raw.mp4
-bash master_qc.sh
+bash master_qc.sh out/render_raw.mp4 out/final.mp4
 ```
