@@ -1,0 +1,1 @@
+{"name":"claude-video-part1","private":true,"scripts":{},"dependencies":{"@fontsource/allura":"^5.3.1","@fontsource/bebas-neue":"^5.3.1","@fontsource/montserrat":"^5.3.1","@fontsource/mukta":"^5.3.1","@remotion/cli":"^4.0.549","@remotion/renderer":"^4.0.549","lucide-react":"^1.88.0","react":"^18.3.1","react-dom":"^18.3.1","remotion":"^4.0.549","typescript":"^7.0.2"}}

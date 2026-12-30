@@ -1,0 +1,15 @@
+के तपाईँलाई थाहा छ? अब Claude AI लाई एउटा Professional Video Editor र Graphic Designer जस्तै काम लगाउन सकिन्छ।
+त्यो पनि आफूले चाहेको डिजाइन, एनिमेसन, टेक्स्ट इफेक्ट र ट्रान्जिसनसहित!
+यदि तपाईँ पनि Claude AI बाट यस्तै भिडियो बनाउन चाहनुहुन्छ भने आजको यो भिडियो अन्तिमसम्म हेर्नुहोस्।
+यसका लागि सबैभन्दा पहिले तपाईँसँग Claude AI को अकाउन्ट हुनुपर्छ।
+त्यसपछि हामीलाई चाहिन्छ केही आवश्यक Skills र Tools हरू।
+पहिलो हो Remotion। यसले हाम्रो भिडियोमा Motion Graphics, Text Animation, Charts, Shapes र विभिन्न Visual Effects तयार गर्न मद्दत गर्छ।
+दोस्रो हो FFmpeg। यसले भिडियो Render, Cut, Merge र MP4 Export गर्न सहयोग गर्छ।
+तेस्रो हो Node.js, जसले Remotion र अन्य आवश्यक कोडहरू चलाउन मद्दत गर्छ।
+त्यसपछि हामीलाई चाहिन्छ Professional Video Editing Skill, Graphic Design Skill, Motion Graphics Skill, Typography Skill र Animation Skill।
+यी Skills को मद्दतले Claude लाई कुन डिजाइन कसरी बनाउने, कुन टेक्स्ट कहाँ राख्ने, कस्तो एनिमेसन दिने र भिडियो कसरी तयार गर्ने भन्ने निर्देशन दिन सकिन्छ।
+अनि आफ्नो आवश्यकता अनुसार Fonts, Icons, Images, Backgrounds, Logos र Music पनि प्रयोग गर्न सकिन्छ।
+सबैभन्दा राम्रो कुरा, यी सबै कुरा सही तरिकाले सेटअप गरिसकेपछि तपाईँले Claude लाई सामान्य भाषामै निर्देशन दिएर Graphic Design भिडियो बनाउन र पटक-पटक परिवर्तन गर्न सक्नुहुन्छ।
+तर एउटा कुरा याद गर्नुहोस्, Claude को Free Plan मा यी सबै सुविधा स्वतः उपलब्ध हुन्छन् भन्ने होइन। Claude Code, Remotion र आवश्यक Tools को छुट्टाछुट्टै सेटअप गर्नुपर्ने हुन सक्छ।
+अब अर्को भागमा म तपाईँहरूलाई यी सबै Skills कसरी बनाउने, कसरी Install गर्ने र Claude बाट एउटा Professional Graphic Design भिडियो कसरी तयार गर्ने भनेर Practical रूपमा देखाउनेछु।
+त्यसैले अर्को भाग हेर्न नबिर्सनुहोला। साथै, अर्को भाग चाहनुहुन्छ भने कमेन्टमा NEXT PART लेख्नुहोस्। तपाईँहरूका लागि म अर्को भाग लिएर आउनेछु, जहाँ यी सबै Skills कसरी बनाउने, Install गर्ने र Claude बाट Professional Graphic Design भिडियो कसरी तयार गर्ने भनेर Practical रूपमा देखाउनेछु।
